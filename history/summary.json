@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
-    "time": 991,
-    "timeDay": 1052,
-    "timeWeek": 1014,
-    "timeMonth": 1054,
-    "timeYear": 1008,
+    "time": 992,
+    "timeDay": 1180,
+    "timeWeek": 1071,
+    "timeMonth": 1065,
+    "timeYear": 1010,
     "dailyMinutesDown": {
       "2026-05-19": 180
     }
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.92%",
-    "time": 897,
-    "timeDay": 1113,
-    "timeWeek": 1177,
-    "timeMonth": 1211,
-    "timeYear": 1003,
+    "time": 898,
+    "timeDay": 1354,
+    "timeWeek": 1246,
+    "timeMonth": 1223,
+    "timeYear": 1006,
     "dailyMinutesDown": {
       "2026-05-19": 422
     }
@@ -51,10 +51,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 623,
-    "timeDay": 518,
-    "timeWeek": 553,
-    "timeMonth": 569,
-    "timeYear": 607,
+    "timeDay": 817,
+    "timeWeek": 616,
+    "timeMonth": 580,
+    "timeYear": 608,
     "dailyMinutesDown": {
       "2026-06-03": 229
     }
@@ -71,10 +71,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 564,
-    "timeDay": 729,
-    "timeWeek": 691,
-    "timeMonth": 748,
-    "timeYear": 616,
+    "timeDay": 771,
+    "timeWeek": 718,
+    "timeMonth": 753,
+    "timeYear": 618,
     "dailyMinutesDown": {
       "2026-06-03": 224
     }
@@ -85,16 +85,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/winden.it.ico",
     "slug": "winden-it-redirect",
     "status": "up",
-    "uptime": "89.47%",
+    "uptime": "89.48%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 1248,
-    "timeDay": 1306,
-    "timeWeek": 1276,
-    "timeMonth": 1355,
-    "timeYear": 1292,
+    "time": 1249,
+    "timeDay": 1397,
+    "timeWeek": 1325,
+    "timeMonth": 1364,
+    "timeYear": 1294,
     "dailyMinutesDown": {
       "2026-06-03": 219
     }
@@ -105,16 +105,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/winden.me.ico",
     "slug": "winden-me-redirect",
     "status": "up",
-    "uptime": "89.48%",
+    "uptime": "89.50%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 1168,
-    "timeDay": 1200,
-    "timeWeek": 1217,
-    "timeMonth": 1268,
-    "timeYear": 1201,
+    "time": 1169,
+    "timeDay": 1294,
+    "timeWeek": 1259,
+    "timeMonth": 1277,
+    "timeYear": 1202,
     "dailyMinutesDown": {
       "2026-06-03": 214
     }
@@ -125,16 +125,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/winden.tech.ico",
     "slug": "winden-tech-redirect",
     "status": "up",
-    "uptime": "89.52%",
+    "uptime": "89.53%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 1123,
-    "timeDay": 1330,
-    "timeWeek": 1199,
-    "timeMonth": 1271,
-    "timeYear": 1171,
+    "time": 1125,
+    "timeDay": 1542,
+    "timeWeek": 1282,
+    "timeMonth": 1285,
+    "timeYear": 1173,
     "dailyMinutesDown": {
       "2026-06-03": 209
     }
@@ -145,18 +145,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/private.storage.ico",
     "slug": "private-storage-website",
     "status": "degraded",
-    "uptime": "36.42%",
+    "uptime": "36.38%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 740,
-    "timeDay": 346,
-    "timeWeek": 453,
-    "timeMonth": 388,
-    "timeYear": 654,
+    "timeDay": 568,
+    "timeWeek": 409,
+    "timeMonth": 397,
+    "timeYear": 653,
     "dailyMinutesDown": {
-      "2027-01-01": 367,
+      "2027-01-02": 337,
+      "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -519,8 +520,7 @@
       "2026-01-06": 1440,
       "2026-01-05": 1440,
       "2026-01-04": 1440,
-      "2026-01-03": 1440,
-      "2026-01-02": 1440
+      "2026-01-03": 1440
     }
   },
   {
@@ -529,18 +529,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/private.storage.ico",
     "slug": "private-storage-redirect",
     "status": "degraded",
-    "uptime": "36.42%",
+    "uptime": "36.38%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
-    "time": 281,
-    "timeDay": 438,
-    "timeWeek": 471,
-    "timeMonth": 313,
-    "timeYear": 297,
+    "time": 282,
+    "timeDay": 570,
+    "timeWeek": 485,
+    "timeMonth": 325,
+    "timeYear": 298,
     "dailyMinutesDown": {
-      "2027-01-01": 367,
+      "2027-01-02": 337,
+      "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -903,8 +904,7 @@
       "2026-01-06": 1440,
       "2026-01-05": 1440,
       "2026-01-04": 1440,
-      "2026-01-03": 1440,
-      "2026-01-02": 1440
+      "2026-01-03": 1440
     }
   },
   {
@@ -913,18 +913,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/privatestorage.app.ico",
     "slug": "private-storage-app-redirect",
     "status": "degraded",
-    "uptime": "36.13%",
+    "uptime": "36.09%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 326,
-    "timeDay": 405,
-    "timeWeek": 385,
-    "timeMonth": 378,
-    "timeYear": 351,
+    "timeDay": 0,
+    "timeWeek": 397,
+    "timeMonth": 384,
+    "timeYear": 352,
     "dailyMinutesDown": {
-      "2027-01-01": 367,
+      "2027-01-02": 337,
+      "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -1287,8 +1288,7 @@
       "2026-01-06": 1440,
       "2026-01-05": 1440,
       "2026-01-04": 1440,
-      "2026-01-03": 1440,
-      "2026-01-02": 1440
+      "2026-01-03": 1440
     }
   },
   {
@@ -1297,18 +1297,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/privatestorage.dev.ico",
     "slug": "private-storage-dev-redirect",
     "status": "degraded",
-    "uptime": "36.13%",
+    "uptime": "36.09%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 334,
-    "timeDay": 339,
-    "timeWeek": 529,
-    "timeMonth": 431,
+    "timeDay": 0,
+    "timeWeek": 548,
+    "timeMonth": 427,
     "timeYear": 362,
     "dailyMinutesDown": {
-      "2027-01-01": 367,
+      "2027-01-02": 337,
+      "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -1671,8 +1672,7 @@
       "2026-01-06": 1440,
       "2026-01-05": 1440,
       "2026-01-04": 1440,
-      "2026-01-03": 1440,
-      "2026-01-02": 1440
+      "2026-01-03": 1440
     }
   },
   {
@@ -1681,18 +1681,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/privatestorage.io.ico",
     "slug": "private-storage-io-redirect",
     "status": "degraded",
-    "uptime": "36.42%",
+    "uptime": "36.38%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 431,
-    "timeDay": 647,
-    "timeWeek": 512,
-    "timeMonth": 490,
-    "timeYear": 451,
+    "timeDay": 654,
+    "timeWeek": 567,
+    "timeMonth": 480,
+    "timeYear": 452,
     "dailyMinutesDown": {
-      "2027-01-01": 367,
+      "2027-01-02": 337,
+      "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -2055,8 +2056,7 @@
       "2026-01-06": 1440,
       "2026-01-05": 1440,
       "2026-01-04": 1440,
-      "2026-01-03": 1440,
-      "2026-01-02": 1440
+      "2026-01-03": 1440
     }
   },
   {
@@ -2065,18 +2065,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/privatestorage.online.ico",
     "slug": "private-storage-online-redirect",
     "status": "degraded",
-    "uptime": "36.40%",
+    "uptime": "36.36%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
-    "time": 696,
-    "timeDay": 379,
-    "timeWeek": 504,
-    "timeMonth": 461,
-    "timeYear": 752,
+    "time": 693,
+    "timeDay": 643,
+    "timeWeek": 510,
+    "timeMonth": 470,
+    "timeYear": 753,
     "dailyMinutesDown": {
-      "2027-01-01": 367,
+      "2027-01-02": 337,
+      "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -2439,8 +2440,7 @@
       "2026-01-06": 1440,
       "2026-01-05": 1440,
       "2026-01-04": 1440,
-      "2026-01-03": 1440,
-      "2026-01-02": 1440
+      "2026-01-03": 1440
     }
   },
   {
@@ -2449,18 +2449,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/privatestorage.org.ico",
     "slug": "private-storage-org-redirect",
     "status": "degraded",
-    "uptime": "36.13%",
+    "uptime": "36.09%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 322,
-    "timeDay": 679,
-    "timeWeek": 411,
-    "timeMonth": 333,
-    "timeYear": 326,
+    "timeDay": 0,
+    "timeWeek": 461,
+    "timeMonth": 339,
+    "timeYear": 327,
     "dailyMinutesDown": {
-      "2027-01-01": 367,
+      "2027-01-02": 337,
+      "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -2823,8 +2824,7 @@
       "2026-01-06": 1440,
       "2026-01-05": 1440,
       "2026-01-04": 1440,
-      "2026-01-03": 1440,
-      "2026-01-02": 1440
+      "2026-01-03": 1440
     }
   },
   {
@@ -2833,18 +2833,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/privatestorage.tech.ico",
     "slug": "private-storage-tech-redirect",
     "status": "degraded",
-    "uptime": "36.13%",
+    "uptime": "36.09%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 262,
-    "timeDay": 507,
-    "timeWeek": 380,
-    "timeMonth": 319,
-    "timeYear": 275,
+    "timeDay": 0,
+    "timeWeek": 386,
+    "timeMonth": 318,
+    "timeYear": 276,
     "dailyMinutesDown": {
-      "2027-01-01": 367,
+      "2027-01-02": 337,
+      "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -3207,8 +3208,7 @@
       "2026-01-06": 1440,
       "2026-01-05": 1440,
       "2026-01-04": 1440,
-      "2026-01-03": 1440,
-      "2026-01-02": 1440
+      "2026-01-03": 1440
     }
   }
 ]
